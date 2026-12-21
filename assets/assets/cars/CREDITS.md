@@ -1,0 +1,209 @@
+# Car photo credits
+
+Photos are from Wikimedia Commons under the licences shown (CC0 / CC BY / CC BY-SA / public domain).
+Gulf-region photos (Saudi / UAE / Bahrain / Kuwait) are used where Commons has them; the rest are generic photos of the same model.
+
+- **patrol** — "Nissan Patrol Desert Edition.jpg" by Subizero, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Nissan_Patrol_Desert_Edition.jpg
+- **supra** — "Toyota Supra SZ (A80) front.jpg" by Tokumeigakarinoaoshima, CC0. https://commons.wikimedia.org/wiki/File:Toyota_Supra_SZ_(A80)_front.jpg
+- **landcruiser** — "Toyota Land Cruiser in the Desert Side-Back View 20120409 1.jpg" by DXR, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_in_the_Desert_Side-Back_View_20120409_1.jpg
+- **hilux** — "Toyota Hilux Single Cab (Bahrain) 2019.jpg" by Mohammed Hamad, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_Hilux_Single_Cab_(Bahrain)_2019.jpg
+- **yaris** — "Toyota Yaris sedan KSA.jpg" by Haysnawri10, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_Yaris_sedan_KSA.jpg
+- **ae86** — "Toyota Sprinter Trueno AE86 2 door.jpg" by SprinterTrueno1985, CC0. https://commons.wikimedia.org/wiki/File:Toyota_Sprinter_Trueno_AE86_2_door.jpg
+- **caprice** — "Chevrolet Caprice SS (WL) 2006 (Front, Saudi Arabia).jpg" by Mohammed Hamad, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Chevrolet_Caprice_SS_(WL)_2006_(Front,_Saudi_Arabia).jpg
+- **camaro** — "J 8654 2010 Chevrolet Camaro SS (7375532122).jpg" by Kurush Pawar from Dubai, United Arab Emirates, CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:J_8654_2010_Chevrolet_Camaro_SS_(7375532122).jpg
+- **gtr** — "G 123 Nissan GT-R (8011406909).jpg" by Kurush Pawar from Dubai, United Arab Emirates, CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:G_123_Nissan_GT-R_(8011406909).jpg
+- **skyline** — "L 34864 Nissan Skyline R34 GT-R (7378814420).jpg" by Kurush Pawar from Dubai, United Arab Emirates, CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:L_34864_Nissan_Skyline_R34_GT-R_(7378814420).jpg
+- **silvia** — "Nissan Silvia S15 Spec S (1).jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Nissan_Silvia_S15_Spec_S_(1).jpg
+- **z350** — "Nissan Fairlady Z33 (350Z) Driven by D.K..jpg" by RaxelX, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Nissan_Fairlady_Z33_(350Z)_Driven_by_D.K..jpg
+- **lc200** — "Toyota Land Cruiser in the Desert Side-Front View 20120409 2.jpg" by DXR, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_in_the_Desert_Side-Front_View_20120409_2.jpg
+- **chaser** — "1999 Toyota Chaser jzx100.jpg" by FactSeekerkk, CC BY 4.0. https://commons.wikimedia.org/wiki/File:1999_Toyota_Chaser_jzx100.jpg
+- **charger** — "Dodge Charger SRT Bahrain.jpg" by Mohammed Hamad, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Dodge_Charger_SRT_Bahrain.jpg
+- **mustang** — "K 5327 2010 Ford Mustang GT (7375701762).jpg" by Kurush Pawar from Dubai, United Arab Emirates, CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:K_5327_2010_Ford_Mustang_GT_(7375701762).jpg
+- **m3** — "BMW M3 (E46) at the 2025 Shannons Adelaide Rally (028A4479).jpg" by Yu Chu Chin, CC BY 4.0. https://commons.wikimedia.org/wiki/File:BMW_M3_(E46)_at_the_2025_Shannons_Adelaide_Rally_(028A4479).jpg
+- **civic** — "Honda Civic Bahrain.jpg" by Mohammed Hamad, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Honda_Civic_Bahrain.jpg
+- **s2000** — "Honda S2000 AP2 (Bahrain).jpg" by Mohammed Hamad, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Honda_S2000_AP2_(Bahrain).jpg
+- **evo** — "Mitsubishi Lancer Evolution X (Bahrain).jpg" by Mohammed Hamad, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_X_(Bahrain).jpg
+- **lexus_rx** — "Lexus RX 450h+ (AALH16) 1X7A1930.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lexus_RX_450h%2B_(AALH16)_1X7A1930.jpg
+- **hyundai_accent** — "2019 Hyundai Accent Preferred in Urban Grey, Front Left, 05-22-2022.jpg" by Elise240SX, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2019_Hyundai_Accent_Preferred_in_Urban_Grey%2C_Front_Left%2C_05-22-2022.jpg
+- **hyundai_santa_fe** — "2024 Hyundai Santa Fe Calligraphy AWD in Rockwood Green Pearl, front right.jpg" by Mr.choppers, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_Calligraphy_AWD_in_Rockwood_Green_Pearl%2C_front_right.jpg
+- **kia_rio_pegas** — "2017 Kia Rio 2 1.3 Front.jpg" by Makizox, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2017_Kia_Rio_2_1.3_Front.jpg
+- **lexus_gs** — "Lexus GS 450h, IAA 2011, Frankfurt am Main (DSC03316).jpg" by Matti Blume, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lexus_GS_450h%2C_IAA_2011%2C_Frankfurt_am_Main_(DSC03316).jpg
+- **kia_optima_k5** — "2018 Kia Optima S front.jpg" by Throwawayacc222, CC0. https://commons.wikimedia.org/wiki/File:2018_Kia_Optima_S_front.jpg
+- **kia_telluride** — "Kia Telluride DSC 8226.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Kia_Telluride_DSC_8226.jpg
+- **lexus_gx** — "LEXUS GX (J150) China (4).jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:LEXUS_GX_(J150)_China_(4).jpg
+- **honda_civic** — "2022 Honda Civic LX Sedan, front right, 11-02-2022.jpg" by MercurySable99, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2022_Honda_Civic_LX_Sedan%2C_front_right%2C_11-02-2022.jpg
+- **nissan_maxima** — "2005 Nissan Maxima 3.5 SL, front right.jpg" by MercurySable99, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2005_Nissan_Maxima_3.5_SL%2C_front_right.jpg
+- **mazda_mazda_6** — "2003 Mazda 6 (GG) Classic hatchback 01.jpg" by jjron (photographer); Edited by OSX., CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:2003_Mazda_6_(GG)_Classic_hatchback_01.jpg
+- **nissan_kicks** — "2018 Nissan Kicks SV front 3.30.19.jpg" by Kevauto, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2018_Nissan_Kicks_SV_front_3.30.19.jpg
+- **nissan_x_trail** — "Nissan X-Trail front 20080131.jpg" by Rudolf Stricker, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Nissan_X-Trail_front_20080131.jpg
+- **lexus_is** — "2021 Lexus IS 300 AWD, front 3.26.21.jpg" by Kevauto, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2021_Lexus_IS_300_AWD%2C_front_3.26.21.jpg
+- **lexus_rc** — "Lexus RC 300h facelift front.jpg" by Rutger van der Maar, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Lexus_RC_300h_facelift_front.jpg
+- **nissan_sunny** — "Nissan Sunny B14 Bahrain.jpg" by ToyGTone, CC0. https://commons.wikimedia.org/wiki/File:Nissan_Sunny_B14_Bahrain.jpg
+- **nissan_juke** — "2020 Nissan Juke N-Connecta DiG-T S-A 1.0 Front.jpg" by Vauxford, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2020_Nissan_Juke_N-Connecta_DiG-T_S-A_1.0_Front.jpg
+- **nissan_murano** — "2015 Dongfeng-Nissan Murano (front).jpg" by User3204, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2015_Dongfeng-Nissan_Murano_(front).jpg
+- **nissan_datsun_pickup** — "Nissan DATSUN TRUCK Single-Cab Long (D22) front.jpg" by Tokumeigakarinoaoshima, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Nissan_DATSUN_TRUCK_Single-Cab_Long_(D22)_front.jpg
+- **infiniti_m_q70** — "2003 Infiniti M45 rear left side.jpg" by Mr.choppers, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:2003_Infiniti_M45_rear_left_side.jpg
+- **infiniti_qx60** — "Infiniti QX60 (L51), 2021, right-front.jpg" by Kazyakuruma, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Infiniti_QX60_(L51)%2C_2021%2C_right-front.jpg
+- **infiniti_qx56_qx80** — "Infiniti QX56 (JA60) Washington DC Metro Area, USA.jpg" by OWS Photography, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Infiniti_QX56_(JA60)_Washington_DC_Metro_Area%2C_USA.jpg
+- **hyundai_azera_grandeur** — "Hyundai Azera IMG001.jpg" by Zotyefan, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hyundai_Azera_IMG001.jpg
+- **hyundai_i10_grand_i10** — "Hyundai i10 in blue.jpg" by Lewis Collard, Attribution. https://commons.wikimedia.org/wiki/File:Hyundai_i10_in_blue.jpg
+- **nissan_pathfinder** — "Nissan Pathfinder Rock Creek (R53) AMA Marbach 2025 DSC 8665.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Nissan_Pathfinder_Rock_Creek_(R53)_AMA_Marbach_2025_DSC_8665.jpg
+- **suzuki_vitara_grand_vitara** — "Suzuki e Vitara Z 4WD.jpg" by TTTNIS, CC0. https://commons.wikimedia.org/wiki/File:Suzuki_e_Vitara_Z_4WD.jpg
+- **genesis_g90** — "Genesis G90 (RS4) DSC 0590.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Genesis_G90_(RS4)_DSC_0590.jpg
+- **genesis_gv70_gv80** — "Genesis GV70 IAA 2021 1X7A0228.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Genesis_GV70_IAA_2021_1X7A0228.jpg
+- **honda_accord** — "2007 Honda Accord Euro R with Mugen tuning front.jpg" by Throwawayacc222, CC0. https://commons.wikimedia.org/wiki/File:2007_Honda_Accord_Euro_R_with_Mugen_tuning_front.jpg
+- **honda_cr_v** — "2018 Honda CR-V (RW MY18) +Sport 2WD wagon (2018-10-22) 01.jpg" by EurovisionNim, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2018_Honda_CR-V_(RW_MY18)_%2BSport_2WD_wagon_(2018-10-22)_01.jpg
+- **mitsubishi_attrage_mirage** — "Mitsubishi Attrage Ho Chi Minh City front.jpg" by EurovisionNim, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mitsubishi_Attrage_Ho_Chi_Minh_City_front.jpg
+- **mitsubishi_galant** — "Mitsubishi Galant VR-4 (E39A) (front three-quarter view) at 14th Ibaraki Vintage Car Show (2).jpg" by Aos.1905, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Mitsubishi_Galant_VR-4_(E39A)_(front_three-quarter_view)_at_14th_Ibaraki_Vintage_Car_Show_(2).jpg
+- **mitsubishi_montero_sport** — "2022 Mitsubishi Montero Sport GLS (front).jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2022_Mitsubishi_Montero_Sport_GLS_(front).jpg
+- **lexus_lx** — "Lexus LX 570 (URJ201W) IMG 4913.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Lexus_LX_570_(URJ201W)_IMG_4913.jpg
+- **nissan_urvan** — "2024 Nissan Urvan 2.5 Standard in Alpine White, front right.jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2024_Nissan_Urvan_2.5_Standard_in_Alpine_White%2C_front_right.jpg
+- **nissan_patrol_y63** — "Nissan Patrol, Ribnitz-Damgarten (P1070877).jpg" by Matti Blume, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Nissan_Patrol%2C_Ribnitz-Damgarten_(P1070877).jpg
+- **hyundai_venue** — "2021 Hyundai Venue SE, front left, 08-24-2022.jpg" by MercurySable99, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2021_Hyundai_Venue_SE%2C_front_left%2C_08-24-2022.jpg
+- **hyundai_tucson** — "Hyundai Tucson (NX4, SWB) PHEV 1X7A1858.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_(NX4%2C_SWB)_PHEV_1X7A1858.jpg
+- **kia_sonet** — "2021 Kia Sonet 1.5 Premiere (Indonesia) front view 02.jpg" by Andra Febrian, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2021_Kia_Sonet_1.5_Premiere_(Indonesia)_front_view_02.jpg
+- **kia_sportage** — "Kia Sportage Plug-in-Hybrid (NQ5) 1X7A0317.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Kia_Sportage_Plug-in-Hybrid_(NQ5)_1X7A0317.jpg
+- **kia_sorento** — "2024 Kia Sorento (MQ4) Ditzingen Mobil IMG 9803.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2024_Kia_Sorento_(MQ4)_Ditzingen_Mobil_IMG_9803.jpg
+- **kia_carnival** — "KIA CARNIVAL (VQ) China (2).jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:KIA_CARNIVAL_(VQ)_China_(2).jpg
+- **honda_hr_v_zr_v** — "Honda HR-V Hybrid 1X7A1882.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Honda_HR-V_Hybrid_1X7A1882.jpg
+- **honda_odyssey** — "Honda ODYSSEY ABSOLUTE EX (RC1) front.jpg" by Tokumeigakarinoaoshima, CC0. https://commons.wikimedia.org/wiki/File:Honda_ODYSSEY_ABSOLUTE_EX_(RC1)_front.jpg
+- **mazda_cx_9_cx_90** — "2012 Mazda CX-9 3.7L V6 2WD, front left, 06-28-2024.jpg" by Ethan Llamas, CC0. https://commons.wikimedia.org/wiki/File:2012_Mazda_CX-9_3.7L_V6_2WD%2C_front_left%2C_06-28-2024.jpg
+- **mazda_bt_50** — "Mazda BT-50 front 20080103.jpg" by Rudolf Stricker, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Mazda_BT-50_front_20080103.jpg
+- **mitsubishi_l200** — "DSC05661 Mitsubishi L200, Bundesheer, Front Right, 2023-10.jpg" by Aciarium, CC BY 4.0. https://commons.wikimedia.org/wiki/File:DSC05661_Mitsubishi_L200%2C_Bundesheer%2C_Front_Right%2C_2023-10.jpg
+- **chevrolet_optra_cruze** — "2004 Chevrolet Optra 1.6 LS, front left, 06-21-2024.jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2004_Chevrolet_Optra_1.6_LS%2C_front_left%2C_06-21-2024.jpg
+- **chevrolet_lumina** — "Chevrolet Lumina Coupe SS Front.jpg" by Mohammed Hamad, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Chevrolet_Lumina_Coupe_SS_Front.jpg
+- **chevrolet_tahoe** — "2024 Chevrolet Tahoe 5.3 Z71 V8, front right, 06-16-2024.jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Tahoe_5.3_Z71_V8%2C_front_right%2C_06-16-2024.jpg
+- **gmc_yukon_denali** — "2021 GMC Yukon Denali in Hunter Metallic, front left.jpg" by Mr.choppers, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:2021_GMC_Yukon_Denali_in_Hunter_Metallic%2C_front_left.jpg
+- **gmc_sierra** — "2024 GMC Sierra EV Denali front view.jpg" by Deathpallie325, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2024_GMC_Sierra_EV_Denali_front_view.jpg
+- **cadillac_cts_ct5** — "2012 Cadillac CTS coupe with Premium Collection, front left, 08-27-2023.jpg" by MercurySable99, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2012_Cadillac_CTS_coupe_with_Premium_Collection%2C_front_left%2C_08-27-2023.jpg
+- **cadillac_ats_ct4** — "Cadillac ATS, front.jpg" by Rutger van der Maar, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Cadillac_ATS%2C_front.jpg
+- **cadillac_srx_xt5_xt6** — "Cadillac SRX front.JPG" by Walterfreudt, Public domain. https://commons.wikimedia.org/wiki/File:Cadillac_SRX_front.JPG
+- **ford_figo** — "Ford Figo front.JPG" by OnkelFordTaunus, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Ford_Figo_front.JPG
+- **ford_focus** — "2018 Ford Focus ST-Line TDCi 1.5 Front.jpg" by Vauxford, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_ST-Line_TDCi_1.5_Front.jpg
+- **ford_explorer** — "Ford Explorer EV IAA 2023 1X7A0593.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Ford_Explorer_EV_IAA_2023_1X7A0593.jpg
+- **ford_expedition** — "Ford Expedition Limited 3.5 EcoBoost 2019.jpg" by RL GNZLZ, CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Ford_Expedition_Limited_3.5_EcoBoost_2019.jpg
+- **ford_ranger** — "Ford Ranger Bahrain.jpg" by Mohammed Hamad, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Ford_Ranger_Bahrain.jpg
+- **jeep_grand_cherokee** — "Jeep Grand Cherokee (WL) 4xe IMG 8481 (cropped).jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_(WL)_4xe_IMG_8481_(cropped).jpg
+- **bmw_x3_x5_x6_x7** — "BMW G45 X3 M50 DSC 8805.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:BMW_G45_X3_M50_DSC_8805.jpg
+- **mercedes_g_class** — "MERCEDES-BENZ G-CLASS (W463) China (2).jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_G-CLASS_(W463)_China_(2).jpg
+- **porsche_911** — "Porsche 911 RUF Kompressor, TC 24, Essen (TCE42877).jpg" by Matti Blume, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Porsche_911_RUF_Kompressor%2C_TC_24%2C_Essen_(TCE42877).jpg
+- **landrover_defender** — "Land Rover Defender 110 Station Wagon 2016 - front.jpg" by DeFacto, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_110_Station_Wagon_2016_-_front.jpg
+- **geely_emgrand_coolray_okavango_monjaro** — "Geely Emgrand, Astana (P1190778).jpg" by Matti Blume, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Geely_Emgrand%2C_Astana_(P1190778).jpg
+- **toyota_yaris_hatchback** — "DSC00769 Toyota Yaris, Carabinieri, Front Left.jpg" by Aciarium, CC BY 4.0. https://commons.wikimedia.org/wiki/File:DSC00769_Toyota_Yaris%2C_Carabinieri%2C_Front_Left.jpg
+- **toyota_corolla** — "Toyota Corolla Cross Hybrid 1X7A1861.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_Hybrid_1X7A1861.jpg
+- **toyota_corolla_cross** — "2022 Toyota Corolla Cross L FWD, Front Left, 11-21-2021.jpg" by Elise240SX, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2022_Toyota_Corolla_Cross_L_FWD%2C_Front_Left%2C_11-21-2021.jpg
+- **toyota_aurion** — "2014 Toyota Aurion Sportivo ZR6 front.jpg" by LuvsMG481, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2014_Toyota_Aurion_Sportivo_ZR6_front.jpg
+- **toyota_avalon** — "TOYOTA AVALON China (152).jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:TOYOTA_AVALON_China_(152).jpg
+- **toyota_rav4** — "Toyota RAV4 (XA10) IMG 1260.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_RAV4_(XA10)_IMG_1260.jpg
+- **toyota_fortuner** — "2018 Toyota Fortuner TRD Sportivo looking from front.jpg" by VulcanSphere, CC BY 4.0. https://commons.wikimedia.org/wiki/File:2018_Toyota_Fortuner_TRD_Sportivo_looking_from_front.jpg
+- **toyota_raize** — "2021 Toyota Raize 1.0T G (Indonesia) front view.jpg" by Andra Febrian, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2021_Toyota_Raize_1.0T_G_(Indonesia)_front_view.jpg
+- **toyota_avanza** — "Toyota Avanza front 1.jpg" by Wagon Master Johnson, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_Avanza_front_1.jpg
+- **toyota_veloz** — "2021 Toyota Veloz 1.5 Q (Indonesia) front view.jpg" by Andra Febrian, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2021_Toyota_Veloz_1.5_Q_(Indonesia)_front_view.jpg
+- **toyota_urban_cruiser** — "Toyota Urban Cruiser (front).jpg" by crash71100, CC0. https://commons.wikimedia.org/wiki/File:Toyota_Urban_Cruiser_(front).jpg
+- **toyota_highlander** — "2011 Toyota Highlander (XU40) IMG 9722.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2011_Toyota_Highlander_(XU40)_IMG_9722.jpg
+- **toyota_fj_cruiser** — "Toyota FJ Cruiser Final Edition Bahrain Front.jpg" by Mohammed Hamad, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_FJ_Cruiser_Final_Edition_Bahrain_Front.jpg
+- **toyota_sequoia** — "2008 Toyota Sequoia SR5 -- NHTSA.jpg" by U.S. National Highway Traffic Safety Administration, Public domain. https://commons.wikimedia.org/wiki/File:2008_Toyota_Sequoia_SR5_--_NHTSA.jpg
+- **toyota_supra_2020** — "Toyota Supra Monrepos 2019 IMG 1898.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_Supra_Monrepos_2019_IMG_1898.jpg
+- **lexus_es** — "2022 Lexus ES 350 (GSZ10) 1X7A5794.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2022_Lexus_ES_350_(GSZ10)_1X7A5794.jpg
+- **nissan_sentra** — "2013 Nissan Sentra SR front left.jpg" by Mr.choppers, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:2013_Nissan_Sentra_SR_front_left.jpg
+- **hyundai_elantra** — "2022 Hyundai Elantra N in Fiery Red, Front Left, 04-18-2022.jpg" by Elise240SX, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2022_Hyundai_Elantra_N_in_Fiery_Red%2C_Front_Left%2C_04-18-2022.jpg
+- **hyundai_creta** — "2021 Hyundai Creta SX(O) CRDi (India) front view.jpg" by Dairokkan9, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2021_Hyundai_Creta_SX(O)_CRDi_(India)_front_view.jpg
+- **hyundai_staria_h1** — "2021 Hyundai Staria 2.2 Lounge AWD in Abyss Black Pearl, front right.jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2021_Hyundai_Staria_2.2_Lounge_AWD_in_Abyss_Black_Pearl%2C_front_right.jpg
+- **kia_k900** — "'15 Kia K900 Inside Carrefour Laval -- Front.JPG" by Bull-Doser, Public domain. https://commons.wikimedia.org/wiki/File:%2715_Kia_K900_Inside_Carrefour_Laval_--_Front.JPG
+- **kia_stinger** — "2023 Kia Stinger GT in HiChroma Red, front right.jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2023_Kia_Stinger_GT_in_HiChroma_Red%2C_front_right.jpg
+- **kia_seltos** — "White KIA Seltos (Front).jpg" by Benespit, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:White_KIA_Seltos_(Front).jpg
+- **kia_mohave** — "Kia Mohave EX 2009.jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Kia_Mohave_EX_2009.jpg
+- **genesis_g70** — "Genesis G70 Shooting Brake 1X7A5787.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Genesis_G70_Shooting_Brake_1X7A5787.jpg
+- **suzuki_ciaz_baleno** — "2016-2017 Suzuki Ciaz GLX 1.4 VC41S (20210922).jpg" by オーバードライブ83, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2016-2017_Suzuki_Ciaz_GLX_1.4_VC41S_(20210922).jpg
+- **chevrolet_aveo_spark** — "Chevrolet Aveo LT hatch front.jpg" by IFCAR, Public domain. https://commons.wikimedia.org/wiki/File:Chevrolet_Aveo_LT_hatch_front.jpg
+- **ford_taurus** — "Ford Taurus Bahrain 2013-2019.jpg" by ToyGTone, CC0. https://commons.wikimedia.org/wiki/File:Ford_Taurus_Bahrain_2013-2019.jpg
+- **ford_crown_victoria_grand_marquis** — "Ford Crown Victoria Bahrain.jpg" by Mohammed Hamad, CC0. https://commons.wikimedia.org/wiki/File:Ford_Crown_Victoria_Bahrain.jpg
+- **ford_edge** — "Ford Edge, IAA 2017, (1Y7A3333).jpg" by Matti Blume, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Ford_Edge%2C_IAA_2017%2C_(1Y7A3333).jpg
+- **ford_f_150** — "Leimershof US-Car-Treffen Ford F-150-20220911-RM-161830.jpg" by Ermell, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Leimershof_US-Car-Treffen_Ford_F-150-20220911-RM-161830.jpg
+- **ford_territory** — "2018 JMC-Ford Territory (front).jpg" by User3204, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2018_JMC-Ford_Territory_(front).jpg
+- **dodge_durango** — "Dodge Durango USDM front.jpg" by Rutger van der Maar, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Dodge_Durango_USDM_front.jpg
+- **bmw_5_series_520_m5** — "BMW 5 SERIES LWB SEDAN (BMW G38) China (49).jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:BMW_5_SERIES_LWB_SEDAN_(BMW_G38)_China_(49).jpg
+- **audi_a4_a6_a8_q5_q7** — "DSC00875 Unmarked Audi A4, Polizia di Stato, Front Right.jpg" by Aciarium, CC BY 4.0. https://commons.wikimedia.org/wiki/File:DSC00875_Unmarked_Audi_A4%2C_Polizia_di_Stato%2C_Front_Right.jpg
+- **changan_eado_cs35_cs75_cs95_uni** — "2023 Changan Eado Plus DLX black front.jpg" by Throwawayacc222, CC0. https://commons.wikimedia.org/wiki/File:2023_Changan_Eado_Plus_DLX_black_front.jpg
+- **chery_chery_jetour_exeed** — "Chery Tiggo Coupe Concept IMG 0926.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Chery_Tiggo_Coupe_Concept_IMG_0926.jpg
+- **gac_empow_gs3_gs8_m8** — "2021 GAC Trumpchi Empow (front).jpg" by User3204, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2021_GAC_Trumpchi_Empow_(front).jpg
+- **toyota_prado** — "Toyota Land Cruiser Prado (J120) 2006 Bahrain.jpg" by Mohammed Hamad, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_(J120)_2006_Bahrain.jpg
+- **nissan_altima** — "2019 Nissan Altima SL 2.5L front 3.22.19.jpg" by Kevauto, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2019_Nissan_Altima_SL_2.5L_front_3.22.19.jpg
+- **infiniti_g35_g37_q50** — "2nd Infiniti G35.jpg" by IFCAR, Public domain. https://commons.wikimedia.org/wiki/File:2nd_Infiniti_G35.jpg
+- **infiniti_fx_qx70** — "Infiniti FX30d S (S51) – Frontansicht, 12. März 2011, Düsseldorf.jpg" by M 93, Attribution. https://commons.wikimedia.org/wiki/File:Infiniti_FX30d_S_(S51)_%E2%80%93_Frontansicht%2C_12._M%C3%A4rz_2011%2C_D%C3%BCsseldorf.jpg
+- **hyundai_sonata** — "Бишкек, Hyundai Sonata на Пушкина.jpg" by Nikolai Bulykin, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_Hyundai_Sonata_%D0%BD%D0%B0_%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0.jpg
+- **hyundai_palisade** — "Hyundai Palisade in white, front left.jpg" by Benespit, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hyundai_Palisade_in_white%2C_front_left.jpg
+- **kia_picanto** — "2017 Kia Picanto GT-Line S 1.2 Front.jpg" by Vauxford, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2017_Kia_Picanto_GT-Line_S_1.2_Front.jpg
+- **chevrolet_traverse** — "2025 Chevrolet Traverse Z71, front left, 09-06-2025.jpg" by MercurySable99, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Traverse_Z71%2C_front_left%2C_09-06-2025.jpg
+- **gmc_terrain** — "2025 GMC Terrain front view.jpg" by Deathpallie325, CC BY 4.0. https://commons.wikimedia.org/wiki/File:2025_GMC_Terrain_front_view.jpg
+- **jeep_wrangler** — "Jeep Wrangler Rubicon 392 IMG 7673.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_Rubicon_392_IMG_7673.jpg
+- **porsche_cayenne_macan** — "Porsche Cayenne Coupé GTS 1X7A7224.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_GTS_1X7A7224.jpg
+- **landrover_range_rover_sport_discovery** — "Land Rover Range Rover Evoque Convertible 2016 - side.jpg" by DeFacto, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Evoque_Convertible_2016_-_side.jpg
+- **toyota_innova** — "Toyota Innova (first generation) (front), Kajang.jpg" by User:Two hundred percent, CC BY-SA 2.5. https://commons.wikimedia.org/wiki/File:Toyota_Innova_(first_generation)_(front)%2C_Kajang.jpg
+- **toyota_hiace** — "Toyota Hiace front.jpg" by Rutger van der Maar, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Toyota_Hiace_front.jpg
+- **lexus_ls** — "LEXUS LS 350 (14).jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:LEXUS_LS_350_(14).jpg
+- **nissan_tiida** — "Nissan Tiida J 009.jpg" by JustAnotherCarDesigner, CC0. https://commons.wikimedia.org/wiki/File:Nissan_Tiida_J_009.jpg
+- **nissan_patrol_y62** — "NISSAN PATROL Y62 China (2).jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:NISSAN_PATROL_Y62_China_(2).jpg
+- **hyundai_centennial_genesis** — "Hyundai Centennial front 20080302.jpg" by Rudolf Stricker, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Hyundai_Centennial_front_20080302.jpg
+- **mazda_cx_3_cx_30** — "2018 Mazda CX-3 Sport Nav+ 4X4 2.0 Front.jpg" by Vauxford, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2018_Mazda_CX-3_Sport_Nav%2B_4X4_2.0_Front.jpg
+- **mitsubishi_outlander** — "Mitsubishi Outlander PHEV, Auto 2025, Zurich (20251029-P1074527).jpg" by Matti Blume, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mitsubishi_Outlander_PHEV%2C_Auto_2025%2C_Zurich_(20251029-P1074527).jpg
+- **chevrolet_captiva** — "Chevrolet Captiva 20090504 front.jpg" by M 93, Public domain. https://commons.wikimedia.org/wiki/File:Chevrolet_Captiva_20090504_front.jpg
+- **dodge_challenger** — "White Dodge Challenger SRT side view.jpg" by Renée Kools, CC BY 4.0. https://commons.wikimedia.org/wiki/File:White_Dodge_Challenger_SRT_side_view.jpg
+- **chrysler_300c** — "2013 Chrysler 300C, front right, 07-13-2024.jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2013_Chrysler_300C%2C_front_right%2C_07-13-2024.jpg
+- **bmw_7_series** — "BMW, IAA 2017 (1Y7A2712).jpg" by MB-one, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:BMW%2C_IAA_2017_(1Y7A2712).jpg
+- **mercedes_ml_gle_gls** — "Mercedes-Benz ML 250 BlueTEC (W 166) – Frontansicht, 26. Februar 2012, Velbert.jpg" by M 93, CC BY-SA 3.0 de. https://commons.wikimedia.org/wiki/File:Mercedes-Benz_ML_250_BlueTEC_(W_166)_%E2%80%93_Frontansicht%2C_26._Februar_2012%2C_Velbert.jpg
+- **vw_jetta_passat_tiguan_touareg** — "2025 Volkswagen Jetta VII DSC 7417.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2025_Volkswagen_Jetta_VII_DSC_7417.jpg
+- **toyota_crown** — "Toyota CROWN 3.5HYBRID RS Advance (6AA-GWS224-AEXAB) front (cropped).jpg" by Tokumeigakarinoaoshima, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_CROWN_3.5HYBRID_RS_Advance_(6AA-GWS224-AEXAB)_front_(cropped).jpg
+- **toyota_rush** — "2024 Toyota Rush GR Sport (Indonesia) front view.jpg" by Andra Febrian, CC0. https://commons.wikimedia.org/wiki/File:2024_Toyota_Rush_GR_Sport_(Indonesia)_front_view.jpg
+- **toyota_granvia** — "Toyota Granvia KCH10W 3.0 G 2WD White Jewelry Toning - front.jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toyota_Granvia_KCH10W_3.0_G_2WD_White_Jewelry_Toning_-_front.jpg
+- **toyota_86_gr86** — "2017 Toyota GT86 PRO D-4S 2.0 Front.jpg" by Vauxford, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2017_Toyota_GT86_PRO_D-4S_2.0_Front.jpg
+- **nissan_qashqai** — "Nissan Qashqai, Bj. 2008 - Front (2008-09-21 ret).jpg" by Spurzem - Lothar Spurzem, CC BY-SA 2.0 de. https://commons.wikimedia.org/wiki/File:Nissan_Qashqai%2C_Bj._2008_-_Front_(2008-09-21_ret).jpg
+- **infiniti_qx50_qx55** — "2019 Infiniti QX50 front 5.22.18.jpg" by Kevauto, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2019_Infiniti_QX50_front_5.22.18.jpg
+- **hyundai_kona** — "Hyundai Kona N IMG 5398.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hyundai_Kona_N_IMG_5398.jpg
+- **hyundai_veracruz** — "2012 Hyundai Veracruz GL AWD in Boulder Gray, Front Left, 08-22-2023.jpg" by Elise240SX, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2012_Hyundai_Veracruz_GL_AWD_in_Boulder_Gray%2C_Front_Left%2C_08-22-2023.jpg
+- **kia_cadenza_k8** — "2019 Kia Cadenza Limited, front right, 11-01-2022.jpg" by MercurySable99, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2019_Kia_Cadenza_Limited%2C_front_right%2C_11-01-2022.jpg
+- **genesis_g80** — "Genesis G80 (DH) IAA 2021 1X7A0163.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Genesis_G80_(DH)_IAA_2021_1X7A0163.jpg
+- **honda_pilot** — "Honda Pilot (YF3-4) Washington DC Metro Area, USA.jpg" by OWS Photography, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Honda_Pilot_(YF3-4)_Washington_DC_Metro_Area%2C_USA.jpg
+- **mitsubishi_lancer** — "Mitsubishi Lancer Evolution VI IMG 0346.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_VI_IMG_0346.jpg
+- **mitsubishi_asx_eclipse_cross** — "Mitsubishi ASX (2nd generation) 1X7A7067.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mitsubishi_ASX_(2nd_generation)_1X7A7067.jpg
+- **isuzu_d_max** — "Isuzu D-Max (first generation) (front), Serdang.jpg" by User:Two hundred percent., CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Isuzu_D-Max_(first_generation)_(front)%2C_Serdang.jpg
+- **isuzu_mu_x** — "2020 Isuzu MU-X LS (black, front).jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2020_Isuzu_MU-X_LS_(black%2C_front).jpg
+- **subaru_forester_outback** — "DSC00771-3 Subaru Forester, Cinofili Guardia di Finanza, Front Left.jpg" by Aciarium, CC BY 4.0. https://commons.wikimedia.org/wiki/File:DSC00771-3_Subaru_Forester%2C_Cinofili_Guardia_di_Finanza%2C_Front_Left.jpg
+- **chevrolet_malibu** — "2017 Chevrolet Malibu (E2XX) front 3.25.18.jpg" by Kevauto, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2017_Chevrolet_Malibu_(E2XX)_front_3.25.18.jpg
+- **chevrolet_impala** — "Chevrolet Impala Convertible (BJ.1959) 6170006.jpg" by Ermell, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Chevrolet_Impala_Convertible_(BJ.1959)_6170006.jpg
+- **chevrolet_corvette** — "Chevrolet Corvette, BAS 24, Brussels (P1170425-RR).jpg" by Matti Blume, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette%2C_BAS_24%2C_Brussels_(P1170425-RR).jpg
+- **chevrolet_trailblazer** — "2021 Chevrolet Trailblazer Activ (front).jpg" by CChanSonichu, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Trailblazer_Activ_(front).jpg
+- **chevrolet_silverado** — "Chevrolet Silverado EV right rear quarter view.jpg" by ITakePhotosOfCars, CC0. https://commons.wikimedia.org/wiki/File:Chevrolet_Silverado_EV_right_rear_quarter_view.jpg
+- **gmc_acadia** — "2013 GMC Acadia front 4.27.18.jpg" by Kevauto, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2013_GMC_Acadia_front_4.27.18.jpg
+- **cadillac_escalade** — "Cadillac Escalade (GMTT1XX) IMG 0799.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Cadillac_Escalade_(GMTT1XX)_IMG_0799.jpg
+- **lincoln_town_car_navigator** — "Lincoln Town Car 20240914 side.jpg" by Mateusmatsuda, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Lincoln_Town_Car_20240914_side.jpg
+- **ram_1500** — "2025 RAM 1500 REV, front NYIAS 2023.jpg" by Kevauto, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2025_RAM_1500_REV%2C_front_NYIAS_2023.jpg
+- **mg_5_gt_zs_rx5_hs** — "MG 5 EV (EP22) 1X7A6207.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:MG_5_EV_(EP22)_1X7A6207.jpg
+- **haval_h6_jolion_h9_tank** — "Haval H6 Supreme+ Edition IMG002.jpg" by Zotyefan, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Haval_H6_Supreme%2B_Edition_IMG002.jpg
+- **byd_byd_petrol_hybrid** — "BYD Dolphin IAA 2023 1X7A0634.jpg" by Alexander-93, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:BYD_Dolphin_IAA_2023_1X7A0634.jpg
+- **toyota_previa** — "2012 Toyota Estima Aeras front.jpg" by LuvsMG481, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2012_Toyota_Estima_Aeras_front.jpg
+- **nissan_xterra** — "2002-2004 Nissan Xterra SE 4WD V6 in Obsidian Black, front left.jpg" by Ethan Llamas, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2002-2004_Nissan_Xterra_SE_4WD_V6_in_Obsidian_Black%2C_front_left.jpg
+- **nissan_navara** — "Nissan Frontier (D41) Pro-4X Automesse Ludwigsburg 2022 1X7A5885.jpg" by Alexander Migl, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Nissan_Frontier_(D41)_Pro-4X_Automesse_Ludwigsburg_2022_1X7A5885.jpg
+- **kia_opirus** — "2005 Kia Amanti, Front Left, 07-20-2021.jpg" by Elise240SX, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:2005_Kia_Amanti%2C_Front_Left%2C_07-20-2021.jpg
+- **mazda_cx_5** — "Mazda CX5 (KF) Washington DC Metro Area, USA.jpg" by OWS Photography, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Mazda_CX5_(KF)_Washington_DC_Metro_Area%2C_USA.jpg
+- **suzuki_jimny** — "Suzuki Jimny, Iceland, 20230430 1704 3701.jpg" by Jakub Hałun, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Suzuki_Jimny%2C_Iceland%2C_20230430_1704_3701.jpg
+- **subaru_impreza_wrx** — "1994 Subaru Impreza WRX STi.jpg" by TTTNIS, CC0. https://commons.wikimedia.org/wiki/File:1994_Subaru_Impreza_WRX_STi.jpg
+- **nissan_armada** — shares the photo of **nissan_patrol_y62** (no free photo of this exact model found).
+- **kia_cerato_k3** — shares the photo of **kia_optima_k5** (no free photo of this exact model found).
+- **honda_city** — shares the photo of **civic** (no free photo of this exact model found).
+- **mazda_cx_7** — shares the photo of **mazda_cx_9_cx_90** (no free photo of this exact model found).
+- **mitsubishi_pajero** — shares the photo of **mitsubishi_montero_sport** (no free photo of this exact model found).
+- **suzuki_swift_dzire** — shares the photo of **suzuki_ciaz_baleno** (no free photo of this exact model found).
+- **chevrolet_suburban** — shares the photo of **chevrolet_tahoe** (no free photo of this exact model found).
+- **ford_fusion** — shares the photo of **ford_taurus** (no free photo of this exact model found).
+
+- **toyota_land_cruiser_300** — "TOYOTA LAND CRUISER (J300) China.jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:TOYOTA_LAND_CRUISER_(J300)_China.jpg
+- **toyota_land_cruiser_70** — "2023 Toyota Land Cruiser 70 front left.jpg" by TTTNIS, CC0. https://commons.wikimedia.org/wiki/File:2023_Toyota_Land_Cruiser_70_front_left.jpg
+- **mazda_mazda_2** — "Mazda2 (DY) – Frontansicht, 25. August 2013, Düsseldorf.jpg" by M 93, CC BY-SA 3.0 de. https://commons.wikimedia.org/wiki/File:Mazda2_(DY)_%E2%80%93_Frontansicht%2C_25._August_2013%2C_D%C3%BCsseldorf.jpg
+- **mazda_mazda_3** — "Mazda3 E-SKYACTIV-X 2.0 M Hybrid Selection (IV) – h 12022023.jpg" by © M 93, CC BY-SA 3.0 de. https://commons.wikimedia.org/wiki/File:Mazda3_E-SKYACTIV-X_2.0_M_Hybrid_Selection_(IV)_%E2%80%93_h_12022023.jpg
+- **lexus_nx** — "LEXUS NX 300h China.jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:LEXUS_NX_300h_China.jpg
+- **bmw_3_series_316_m3** — "BMW 3 SERIES LWB SEDAN (G28) China (2).jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:BMW_3_SERIES_LWB_SEDAN_(G28)_China_(2).jpg
+- **mercedes_e_cls** — "MERCEDES-BENZ E-CLASS SEDAN LWB (V212) China.jpg" by Dinkun Chen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_E-CLASS_SEDAN_LWB_(V212)_China.jpg
+- **mercedes_s_class** — "Mercedes-Benz W140 S-Class Sedan.JPG" by Bull-Doser, Public domain. https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W140_S-Class_Sedan.JPG
+- **mercedes_c_cla** — "Mercedes-Benz C-Class w204 amk.jpg" by AngMoKio, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C-Class_w204_amk.jpg
+- **toyota_land_cruiser_100** — "Toyota Land Cruiser in the Desert Side-Back View 20120409 1.jpg" by DXR, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_in_the_Desert_Side-Back_View_20120409_1.jpg
