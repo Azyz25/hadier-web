@@ -96,14 +96,14 @@
 
   window.EngineGamepad = {
     // [connected, r2, l2, r1, l1, cross, circle, square, triangle, options, share,
-    //  dUp, dDown, dLeft, dRight, rsx, rsy, lsx, lsy]
+    //  dUp, dDown, dLeft, dRight, rsx, rsy, lsx, lsy, l3, r3]
     poll: function () {
       const p = pickPad();
-      if (!p) { padIndex = -1; return [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; }
+      if (!p) { padIndex = -1; return [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; }
       padIndex = p.index;
       const ax = (i) => (p.axes && p.axes[i] !== undefined ? p.axes[i] : 0);
       return [1, val(p, 7), val(p, 6), prs(p, 5), prs(p, 4), prs(p, 0), prs(p, 1), prs(p, 2), prs(p, 3),
-        prs(p, 9), prs(p, 8), prs(p, 12), prs(p, 13), prs(p, 14), prs(p, 15), ax(2), ax(3), ax(0), ax(1)];
+        prs(p, 9), prs(p, 8), prs(p, 12), prs(p, 13), prs(p, 14), prs(p, 15), ax(2), ax(3), ax(0), ax(1), prs(p, 10), prs(p, 11)];
     },
     getId: function () { const p = pickPad(); return p ? p.id : ''; },
 
