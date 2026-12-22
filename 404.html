@@ -49,8 +49,34 @@
   <script src="sfx.js"></script>
   <link rel="manifest" href="manifest.json">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060152246613920" crossorigin="anonymous"></script>
+  <style>
+    html,body{margin:0;height:100%;background:#0b0c10}
+    #boot{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0b0c10;color:#e8e8ea;font:600 17px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;direction:rtl;text-align:center;padding:24px;transition:opacity .25s}
+    #boot .sp{width:44px;height:44px;border-radius:50%;border:4px solid #2a2d36;border-top-color:#ff7a3d;animation:bsp .9s linear infinite}
+    @keyframes bsp{to{transform:rotate(360deg)}}
+    #boot small{display:block;font-weight:400;font-size:14px;color:#9a9ca6;max-width:320px;word-break:break-word}
+    #boot button{font:inherit;background:#ff7a3d;color:#111;border:0;border-radius:14px;padding:12px 28px;cursor:pointer}
+    #boot .er{display:none;flex-direction:column;align-items:center;gap:14px}
+  </style>
 </head>
 <body>
+  <div id="boot"><div class="sp" id="bsp"></div><div id="bmsg">جاري تحميل هدير…</div>
+    <div class="er" id="ber"><div>تعذّر فتح اللعبة في هذا المتصفح</div>
+      <small>إذا فتحت الرابط من داخل تطبيق (سناب، إنستقرام، تيك توك…) اضغط ⋯ أو أيقونة المشاركة ثم «فتح في Safari / Chrome».</small>
+      <button onclick="location.reload()">إعادة المحاولة</button><small id="bdet" dir="ltr"></small></div></div>
+  <script>
+    (function () {
+      var boot = document.getElementById('boot'), det = [];
+      function done() { if (boot && boot.parentNode) { boot.style.opacity = '0'; setTimeout(function () { boot && boot.parentNode && boot.parentNode.removeChild(boot); }, 300); } }
+      window.addEventListener('flutter-first-frame', done);
+      new MutationObserver(function (m, o) { if (document.querySelector('flt-glass-pane')) { setTimeout(done, 1200); o.disconnect(); } }).observe(document.documentElement, { childList: true, subtree: true });
+      function fail() { var e = document.getElementById('ber'); if (!e || !boot.parentNode) return; document.getElementById('bsp').style.display = 'none'; document.getElementById('bmsg').style.display = 'none'; e.style.display = 'flex'; document.getElementById('bdet').textContent = det.slice(0, 2).join(' | ').slice(0, 200); }
+      window.addEventListener('error', function (ev) { det.push(String(ev.message || ev.type)); });
+      window.addEventListener('unhandledrejection', function (ev) { det.push(String(ev.reason && ev.reason.message || ev.reason)); });
+      setTimeout(function () { if (!document.querySelector('flt-glass-pane')) { det.push('slow/' + (navigator.userAgent.match(/(Instagram|Snapchat|TikTok|FBAN|Line|Telegram)/) || ['web'])[0]); fail(); } }, 25000);
+    })();
+  </script>
+
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
