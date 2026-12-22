@@ -49,8 +49,12 @@
   <script src="sfx.js"></script>
   <link rel="manifest" href="manifest.json">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060152246613920" crossorigin="anonymous"></script>
+  <script src="ads-config.js"></script>
+  <script src="ads-layout.js"></script>
 </head>
 <body>
+  <div id="game" style="position:fixed;top:0;left:0;right:0;bottom:0"></div>
+  <div id="ad-bar" style="display:none;position:fixed;left:0;right:0;bottom:0;height:60px;background:#0b0d12;z-index:2;overflow:hidden"></div>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
