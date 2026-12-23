@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <script>
+    // iPhone/iPad: send straight to the App Store (web game is Android + desktop only)
+    (function () {
+      var ua = navigator.userAgent || '';
+      if (/bot|crawl|spider|Mediapartners|Lighthouse/i.test(ua)) return;
+      var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (ios) location.replace('https://apps.apple.com/app/id6850146910');
+    })();
+  </script>
+
   <!--
     If you are serving your web app in a path other than the root, change the
     href value below to reflect the base path you are serving from.
