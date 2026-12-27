@@ -1,100 +1,109 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
 <head>
-  <script>
-    // iPhone/iPad: send straight to the App Store (web game is Android + desktop only)
-    (function () {
-      var ua = navigator.userAgent || '';
-      if (/bot|crawl|spider|Mediapartners|Lighthouse/i.test(ua)) return;
-      var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-      if (ios) location.replace('https://apps.apple.com/app/id6850146910');
-    })();
-  </script>
-
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/">
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="هدير: عداد موترك وصوت مكينته">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="هدير">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>هدير</title>
-  <script>
-    // anonymous visit counter: one random id per browser, one hit per page load
-    (function () {
-      try {
-        var k = 'hid', id = localStorage.getItem(k);
-        if (!id) {
-          id = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()).replace(/[^A-Za-z0-9-]/g, '');
-          localStorage.setItem(k, id);
-        }
-        fetch('https://bahr.azyz.site/v1/hit', { method: 'POST', body: JSON.stringify({ id: id }), keepalive: true, headers: { 'content-type': 'text/plain' } }).catch(function () {});
-      } catch (e) {}
-    })();
-  </script>
-  <script src="pcm_engine.js"></script>
-  <script src="dualsense_hid.js"></script>
-  <script src="gamepad.js"></script>
-  <script src="sfx.js"></script>
-  <link rel="manifest" href="manifest.json">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060152246613920" crossorigin="anonymous"></script>
-  <style>
-    html,body{margin:0;height:100%;background:#0b0c10}
-    #boot{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0b0c10;color:#e8e8ea;font:600 17px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;direction:rtl;text-align:center;padding:24px;transition:opacity .25s}
-    #boot .sp{width:44px;height:44px;border-radius:50%;border:4px solid #2a2d36;border-top-color:#ff7a3d;animation:bsp .9s linear infinite}
-    @keyframes bsp{to{transform:rotate(360deg)}}
-    #boot small{display:block;font-weight:400;font-size:14px;color:#9a9ca6;max-width:320px;word-break:break-word}
-    #boot button{font:inherit;background:#ff7a3d;color:#111;border:0;border-radius:14px;padding:12px 28px;cursor:pointer}
-    #boot .er{display:none;flex-direction:column;align-items:center;gap:14px}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>هدير | حمّل اللعبة الآن</title>
+<meta name="description" content="هدير: محاكي المواتر والمكاين. حمّلها للآيفون أو الأندرويد، أو العبها من المتصفح.">
+<meta name="theme-color" content="#0B0C10">
+<link rel="canonical" href="https://hadier.azyz.site/">
+<meta property="og:title" content="هدير | حمّل اللعبة الآن">
+<meta property="og:description" content="محاكي المواتر والمكاين: قير وكلتش وتعديل.">
+<meta property="og:image" content="https://hadier.azyz.site/img/interior.jpg">
+<meta property="og:url" content="https://hadier.azyz.site/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/icons/Icon-192.png">
+<link rel="manifest" href="/manifest.json">
+<script>
+  // show the store that fits the device; anything else gets both
+  (function () {
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var device = ios ? 'ios' : /Android/i.test(ua) ? 'android' : 'other';
+    document.documentElement.setAttribute('data-device', device);
+  })();
+</script>
+<script>
+  // anonymous visit counter: one random id per browser, one hit per page load
+  (function () {
+    try {
+      var k = 'hid', id = localStorage.getItem(k);
+      if (!id) {
+        id = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()).replace(/[^A-Za-z0-9-]/g, '');
+        localStorage.setItem(k, id);
+      }
+      fetch('https://bahr.azyz.site/v1/hit', { method: 'POST', body: JSON.stringify({ id: id }), keepalive: true, headers: { 'content-type': 'text/plain' } }).catch(function () {});
+    } catch (e) {}
+  })();
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060152246613920" crossorigin="anonymous"></script>
+<style>
+  @font-face{font-family:Thmanyah;font-weight:400;src:url(/assets/assets/fonts/thmanyahsans-Regular.otf) format("opentype");font-display:swap}
+  @font-face{font-family:Thmanyah;font-weight:700;src:url(/assets/assets/fonts/thmanyahsans-Bold.otf) format("opentype");font-display:swap}
+  @font-face{font-family:Thmanyah;font-weight:900;src:url(/assets/assets/fonts/thmanyahsans-Black.otf) format("opentype");font-display:swap}
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html{background:#0b0c10;color-scheme:dark}
+  body{font-family:Thmanyah,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:#f5f5f7;line-height:1.6;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+  main{width:100%;max-width:1040px;margin:0 auto;padding:calc(24px + env(safe-area-inset-top)) 20px 32px;flex:1;display:grid;gap:22px;align-content:center}
+  .intro{text-align:center}
+  .intro img{width:min(190px,48vw);height:auto;display:block;margin:0 auto 4px}
+  .intro p{color:#a1a1aa;font-size:16px}
+  h1{font-weight:900;font-size:clamp(28px,8vw,40px);line-height:1.3;margin-top:8px}
+  .art{display:grid;gap:14px;align-content:center}
+  .shot{border-radius:20px;border:1px solid rgba(255,255,255,.14);width:100%;height:auto;display:block;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+  .dash{max-width:520px;width:100%;height:auto;display:block;margin:0 auto;border-radius:20px}
+  .actions{display:grid;gap:12px;width:100%;max-width:420px;margin:0 auto}
+  .btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:56px;border-radius:18px;padding:10px 18px;font-weight:700;font-size:18px;text-decoration:none;color:#f5f5f7;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);transition:transform .2s,background .2s}
+  .btn:hover{background:rgba(255,255,255,.13)}
+  .btn:active{transform:scale(.97)}
+  .btn svg{width:22px;height:22px;flex:none;fill:currentColor}
+  .btn.store{background:#ff6b2c;border-color:#ff6b2c;color:#111}
+  .btn.store:hover{background:#ff7d45}
+  .btn:focus-visible,a:focus-visible{outline:3px solid #ffb38a;outline-offset:2px}
+  html[data-device="ios"] .android,html[data-device="android"] .ios{display:none}
+  .rate{text-align:center;color:#c9c9d1;font-size:14px}
+  footer{padding:18px 20px calc(22px + env(safe-area-inset-bottom));text-align:center;font-size:13px;color:#8a8a94;border-top:1px solid rgba(255,255,255,.08)}
+  footer nav{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:6px}
+  footer a{color:#c9c9d1;text-decoration:none}
+  @media(min-width:880px){
+    main{grid-template-columns:400px 1fr;column-gap:44px}
+    .intro{grid-column:1;grid-row:1;align-self:end}
+    .actions{grid-column:1;grid-row:2;align-self:start}
+    .art{grid-column:2;grid-row:1 / span 2}
+  }
+  @media(prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
 </head>
 <body>
-  <div id="boot"><div class="sp" id="bsp"></div><div id="bmsg">جاري تحميل هدير…</div>
-    <div class="er" id="ber"><div>تعذّر فتح اللعبة في هذا المتصفح</div>
-      <small>إذا فتحت الرابط من داخل تطبيق (سناب، إنستقرام، تيك توك…) اضغط ⋯ أو أيقونة المشاركة ثم «فتح في Safari / Chrome».</small>
-      <button onclick="location.reload()">إعادة المحاولة</button><small id="bdet" dir="ltr"></small></div></div>
-  <script>
-    (function () {
-      var boot = document.getElementById('boot'), det = [];
-      function done() { if (boot && boot.parentNode) { boot.style.opacity = '0'; setTimeout(function () { boot && boot.parentNode && boot.parentNode.removeChild(boot); }, 300); } }
-      window.addEventListener('flutter-first-frame', done);
-      new MutationObserver(function (m, o) { if (document.querySelector('flt-glass-pane')) { setTimeout(done, 1200); o.disconnect(); } }).observe(document.documentElement, { childList: true, subtree: true });
-      function fail() { var e = document.getElementById('ber'); if (!e || !boot.parentNode) return; document.getElementById('bsp').style.display = 'none'; document.getElementById('bmsg').style.display = 'none'; e.style.display = 'flex'; document.getElementById('bdet').textContent = det.slice(0, 2).join(' | ').slice(0, 200); }
-      window.addEventListener('error', function (ev) { det.push(String(ev.message || ev.type)); });
-      window.addEventListener('unhandledrejection', function (ev) { det.push(String(ev.reason && ev.reason.message || ev.reason)); });
-      setTimeout(function () { if (!document.querySelector('flt-glass-pane')) { det.push('slow/' + (navigator.userAgent.match(/(Instagram|Snapchat|TikTok|FBAN|Line|Telegram)/) || ['web'])[0]); fail(); } }, 25000);
-    })();
-  </script>
+<main>
+  <div class="intro">
+    <img src="/img/wordmark.png" alt="هدير" width="230" height="104">
+    <p>محاكي المواتر والمكاين: قير وكلتش وتعديل</p>
+    <h1>حمّل اللعبة الآن</h1>
+  </div>
 
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
+  <div class="actions">
+    <a class="btn store ios" href="https://apps.apple.com/app/id6850146910">حمّل من App Store</a>
+    <a class="btn store android" href="https://play.google.com/store/apps/details?id=com.bahr.engine_sim">حمّل من Google Play</a>
+    <a class="btn" href="/play/">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg>
+      <span>العب بالمتصفح</span>
+    </a>
+    <a class="btn" href="https://t.me/hadeer_game" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 21 4l-3 16-5.5-4-3 3v-5l8-7-10 6z"/></svg>
+      <span>قناة هدير في تيليجرام</span>
+    </a>
+    <p class="rate">بعد ما تجرّبها قيّم التطبيق في المتجر، تقييمك يفيدنا ويساعدنا.</p>
+  </div>
 
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
-  <script src="flutter_bootstrap.js" async></script>
+  <div class="art">
+    <img class="shot" src="/img/interior.jpg" alt="داخلية موتر وطريق صحراوي من لعبة هدير" width="1280" height="591">
+    <img class="dash" src="/img/dashboard.png" alt="طبلون من لعبة هدير" width="1000" height="418">
+  </div>
+</main>
+<footer>
+  <nav><a href="/about.html">عن هدير</a><a href="/faq.html">أسئلة شائعة</a><a href="/privacy.html">سياسة الخصوصية</a><a href="/contact.html">تواصل معنا</a></nav>
+  © 2026 هدير
+</footer>
 </body>
 </html>
